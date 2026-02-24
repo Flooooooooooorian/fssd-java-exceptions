@@ -5,7 +5,12 @@ class Bella {
 
         String gebackenePizza;
 
-        gebackenePizza = SuperOfen2000.backe(pizza);
+//        try {
+            gebackenePizza = SuperOfen2000.backe(pizza);
+//        }
+//        catch (OfenKaputtException e) {
+//            gebackenePizza = "rohe " + pizza;
+//        }
 
         String fertigePizza = gebackenePizza + " im Karton";
         System.out.println("Bella: Hier die fertige Pizza!");
